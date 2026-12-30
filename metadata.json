@@ -1,0 +1,6 @@
+{
+  "name": "Vesper",
+  "description": "Unified self-hosted Rust media server dashboard featuring hardware transcoding (VAAPI/NVENC), subtitle extraction, TMDB metadata scraping, automated media acquisition, Authelia/Authentik SSO, and SQLite/PostgreSQL single-binary deployment configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
